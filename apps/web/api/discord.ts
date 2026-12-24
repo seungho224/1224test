@@ -1,5 +1,5 @@
-import type { ApiRequest, ApiResponse } from './_lib/http';
-import { sameOrigin } from './_lib/http';
+import type { ApiRequest, ApiResponse } from './_lib/http.js';
+import { sameOrigin } from './_lib/http.js';
 import type { ImmediateNotice, NoteCategory } from '../src/types';
 
 const categories: NoteCategory[] = ['announcements', 'rules', 'activities', 'other'];
