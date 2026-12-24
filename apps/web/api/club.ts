@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
-import type { ApiRequest, ApiResponse } from './_lib/http';
-import { isRecord, sameOrigin } from './_lib/http';
 import type { ClubNote, ClubSchedule, Database, NoteCategory } from '../src/types';
+import type { ApiRequest, ApiResponse } from './_lib/http.js';
+import { isRecord, sameOrigin } from './_lib/http.js';
 
 const categories: NoteCategory[] = ['announcements', 'rules', 'activities', 'other'];
 const noteColumns = 'id, category, title, content, author_id, author_name, created_at';
